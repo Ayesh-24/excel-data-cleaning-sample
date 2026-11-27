@@ -1,7 +1,7 @@
 # Excel Data Cleaning — Before / After Sample
 
 **Sample work — created as a portfolio sample, not client work**
-Author: Ayesha Madni — BS IT
+Author: Ayesha Madni
 
 A small before/after demo of spreadsheet data cleaning: a messy 5-row sample file cleaned into 3 unique, consistent rows. The names and emails are made-up sample data (example.com addresses) — not a real client file.
 
@@ -26,4 +26,4 @@ https://www.fiverr.com/ashu1239/clean-excel-data-and-organize-your-spreadsheets-
 Fiverr profile: https://www.fiverr.com/ashu1239
 
 *Sample work — created as a portfolio sample, not client work. No client, review, or earnings claims are made.*
-*Author: Ayesha Madni — BS IT*
+*Author: Ayesha Madni*

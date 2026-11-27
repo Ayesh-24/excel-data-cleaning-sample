@@ -1,7 +1,7 @@
 # Excel Data Cleaning — Before / After Sample Summary
 
 **Sample work — created as a portfolio sample, not client work**
-Author: Ayesha Madni — BS IT
+Author: Ayesha Madni
 Related gig: I will clean Excel data, remove duplicates and organize Google Sheets
 https://www.fiverr.com/ashu1239/clean-excel-data-and-organize-your-spreadsheets-professionally
 
@@ -53,4 +53,4 @@ Source files (actual, on disk):
 This is a deliberately small 5-row demo so every fix is visible at a glance. The same cleaning steps (dedupe, trim, case, email fixes, date standardization, numeric amounts, sorting) apply to larger Excel/Google Sheets files in the gig.
 
 *Sample work — created as a portfolio sample, not client work.*
-*Author: Ayesha Madni — BS IT*
+*Author: Ayesha Madni*
